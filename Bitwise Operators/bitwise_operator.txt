@@ -1,0 +1,10 @@
+Operator Precendence( Priority list of operator)
+
+Priority 1 :- ! (not), ++ (Increment), -- (Decrement) -> R to L
+Priority 2 :- * (multiply), / (division), % (modulo) -> L to R
+Priority 3 :- + (Addition), - (Substraction) -> L to R
+Priority 4 :- < (Less Then), <= (Less then equal to), > (Greater Then), >= (Greater then equal to)  -> L to R
+Priority 5 :-  == (Double equal to), != (Not equal to) -> L to R
+Priority 6 :- && (AND) -> L to R
+Priority 7 :- || (OR) -> L to R
+Priority 8 :-  = (Assignment Operator) -> R to L
