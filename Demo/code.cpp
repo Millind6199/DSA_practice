@@ -5,6 +5,13 @@ int main(){
     double a;
     double b;
 
+    // int abc = 10;
+    //float xyz = 10.3454f;
+
+    // cout << "Division = " << (abc / 0) << "\n"; // Gives me error
+
+    // cout << "Division = " << (xyz / 0) << "\n"; // Gives me infinity
+ 
     cout << "Please enter value: ";
     cin >> a;
 
