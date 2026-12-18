@@ -18,6 +18,8 @@ int main(){
     cout << "Please enter value: ";
     cin >> b;
 
+    cout << "\nLocation of variable stored in computer memory : " << &a << "\n";
+
     cout << "Sum = " << (a + b) << endl;
     cout << "Diff = " << (a - b) << endl;
     cout << "Product = " << (a * b) << endl;
