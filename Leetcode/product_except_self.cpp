@@ -10,12 +10,6 @@ vector<int> productExceptSelf(vector<int> &nums)
     for(int i = 1; i < n; i++){
         answer[i] = answer[i-1] * nums[i-1];
 
-        cout << "Iteration answer[" << i << "] = i-1 :- " << i-1 << " anwer[i-1] :- " << answer[i-1] << " & nums[i-1] :- " << nums[i-1] << endl;
-
-    }
-
-    for(int i = 0; i < n; i++){
-        cout << "answer[i] = " << answer[i] << endl;
     }
 
     int suffix = 1;
